@@ -1,0 +1,28 @@
+Step 3: Enable Dart Support
+
+Once the project is open, Android Studio may prompt:
+“No module is selected, Dart support will be disabled.”
+
+Go to File → Project Structure → Modules
+
+Make sure the root module (CB_BRICKS_VMS) is selected.
+
+--------------------------------------------------------
+
+Then go to Settings → Languages & Frameworks → Dart
+
+Tick Enable Dart support for the project
+
+Dart SDK path:
+E:\Users\ADMIN\Downloads\downloads\flutter\bin\cache\dart-sdk
+
+
+
+
+-----------------------------------------------
+Step 4: Set Entry Point
+
+Go to Run → Edit Configurations
+
+Make sure Dart Entry Point is:
+E:\Users\ADMIN\Documents\flutter\CB_BRICKS_VMS\lib\main.dart
